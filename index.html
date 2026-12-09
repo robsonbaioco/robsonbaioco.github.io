@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Robson Baioco · Desenvolvedor de Software</title>
   <meta name="description" content="Robson Samir Baioco, desenvolvedor de software sênior em Ribeirão Preto. Back-end PHP e Laravel e integrações entre sistemas.">
-  <meta name="author" content="Robson Samir Baioco">
+  <link rel="canonical" href="https://robsonbaioco.github.io/">
+  <link rel="alternate" hreflang="pt-BR" href="https://robsonbaioco.github.io/">
+  <link rel="alternate" hreflang="en" href="https://robsonbaioco.github.io/en/">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Robson Baioco · Desenvolvedor de Software">
   <meta property="og:description" content="Back-end PHP e Laravel e integrações entre sistemas.">
@@ -15,73 +17,139 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
-  <script>
-    try { var t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
-  </script>
+  <script>try { var t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
 </head>
 <body>
-  <main class="pagina">
+  <div class="barra">
+    <div class="barra-in">
+      <p class="req" style="margin:0"><span class="metodo">GET</span><span class="url">/robson</span><span class="status">200 OK</span></p>
+      <nav class="ferramentas" aria-label="Idioma e tema">
+        <a href="./" hreflang="pt-BR" aria-current="page">PT</a>
+        <a href="en/" hreflang="en" lang="en">EN</a>
+        <button class="tema" type="button" aria-label="Alternar tema claro e escuro" title="Alternar tema">◐</button>
+      </nav>
+    </div>
+  </div>
 
-    <header class="topo">
-      <img class="avatar" src="assets/avatar.png" width="72" height="72" alt="Desenho do Robson de óculos e moletom azul">
-      <h1>Robson Baioco</h1>
-      <p class="cargo">Desenvolvedor de Software Sênior · Ribeirão Preto, SP</p>
-      <p class="intro">Há 10 anos desenvolvo software, com foco em back-end PHP e Laravel e em integrações entre sistemas. Gosto de trabalhar ponta a ponta: entender o problema com quem usa, construir, colocar em produção e manter funcionando.</p>
-      <ul class="contatos">
-        <li><a href="https://www.linkedin.com/in/robsonbaioco/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://github.com/robsonbaioco" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="mailto:rsbaioco@gmail.com">E-mail</a></li>
-      </ul>
+  <main class="pagina">
+    <header class="hero">
+      <img class="avatar" src="assets/avatar.png" width="168" height="168" alt="Desenho do Robson de óculos e moletom azul">
+      <div>
+        <p class="cmd"><span class="ps">$</span> curl <span class="arg">robsonbaioco.github.io/whoami</span></p>
+        <h1>Robson Samir Baioco</h1>
+        <pre class="json"><span class="p">{</span>
+  <span class="k">"cargo"</span><span class="p">:</span> <span class="s">"Desenvolvedor de Software Sênior"</span><span class="p">,</span>
+  <span class="k">"foco"</span><span class="p">:</span> <span class="s">"back-end PHP e Laravel, integrações"</span><span class="p">,</span>
+  <span class="k">"local"</span><span class="p">:</span> <span class="s">"Ribeirão Preto, SP"</span>
+<span class="p">}</span></pre>
+        <p class="intro">Há 10 anos faço sistemas conversarem. Gosto de trabalhar ponta a ponta: entender o problema com quem usa, construir, colocar em produção e manter funcionando.</p>
+        <nav class="contato" aria-label="Contato">
+          <a class="botao principal" href="mailto:rsbaioco@gmail.com">rsbaioco@gmail.com</a>
+          <a class="botao" href="https://www.linkedin.com/in/robsonbaioco/" target="_blank" rel="me noopener">LinkedIn</a>
+          <a class="botao" href="https://github.com/robsonbaioco" target="_blank" rel="me noopener">GitHub</a>
+        </nav>
+      </div>
     </header>
 
-    <section aria-labelledby="t-exp">
-      <h2 id="t-exp">Experiência</h2>
-      <ul class="linhas">
-        <li><span class="quem">Itograss <em>Sênior</em></span><span class="quando">2024 — hoje</span></li>
-        <li><span class="quem">Funcional Health Tech <em>Pleno</em></span><span class="quando">2023 — 2024</span></li>
-        <li><span class="quem">Carefy <em>Pleno</em></span><span class="quando">2021 — 2023</span></li>
-        <li><span class="quem">Véspera <em>Júnior</em></span><span class="quando">2019 — 2021</span></li>
-        <li><span class="quem">Hemocentro de Ribeirão Preto <em>Bolsista CNPq</em></span><span class="quando">2016 — 2019</span></li>
+    <section aria-labelledby="h-dest">
+      <h2 id="h-dest"><span class="ep"><b>GET</b>/destaques</span>Destaques</h2>
+      <ul class="destaques">
+        <li class="c1"><strong>10 anos</strong><span>desenvolvendo software, de healthtechs ao agronegócio</span></li>
+        <li class="c2"><strong>Open source</strong><span>contribuições mescladas no PhoneBox, projeto com mais de 14 mil estrelas</span></li>
+        <li class="c3"><strong>USP</strong><span>Informática Biomédica, e MBA em Arquitetura de Software</span></li>
       </ul>
     </section>
 
-    <section aria-labelledby="t-proj">
-      <h2 id="t-proj">Projetos</h2>
+    <section aria-labelledby="h-exp">
+      <h2 id="h-exp"><span class="ep"><b>GET</b>/experiencia</span>Experiência</h2>
+      <ol class="tempo">
+        <li class="c1">
+          <p class="periodo">2024 — atual</p>
+          <h3>Itograss</h3>
+          <p class="cargo">Desenvolvedor de Software Sênior</p>
+          <p class="desc">Back-end e integrações de sistemas na TI interna de uma empresa do agronegócio.</p>
+        </li>
+        <li class="c2">
+          <p class="periodo">2023 — 2024</p>
+          <h3>Funcional Health Tech</h3>
+          <p class="cargo">Desenvolvedor de Software Pleno</p>
+          <p class="desc">Evolução de uma plataforma de benefício em medicamentos usada por grandes redes de farmácia.</p>
+        </li>
+        <li class="c3">
+          <p class="periodo">2021 — 2023</p>
+          <h3>Carefy</h3>
+          <p class="cargo">Desenvolvedor de Software Pleno</p>
+          <p class="desc">SaaS para operadoras de saúde: novas telas e integração dos dados de cada cliente.</p>
+        </li>
+        <li class="c4">
+          <p class="periodo">2019 — 2021</p>
+          <h3>Véspera</h3>
+          <p class="cargo">Desenvolvedor de Software Júnior</p>
+          <p class="desc">Sistemas web, sites e e-commerce para clientes de saúde, educação e mercado imobiliário.</p>
+        </li>
+        <li class="c1">
+          <p class="periodo">2016 — 2019</p>
+          <h3>Hemocentro de Ribeirão Preto</h3>
+          <p class="cargo">Desenvolvedor, bolsista CNPq</p>
+          <p class="desc">Concebi e desenvolvi sozinho o sistema de documentos da Gestão da Qualidade.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="h-proj">
+      <h2 id="h-proj"><span class="ep"><b>GET</b>/projetos</span>Projetos</h2>
       <ul class="projetos">
         <li>
-          <a href="https://github.com/ersinkoc/phonebox" target="_blank" rel="noopener">PhoneBox <span aria-hidden="true">↗</span></a>
-          <p>Contribuições open source para um projeto que transforma um celular antigo em painel de mesa para o PC.</p>
+          <span class="tag">open source</span>
+          <h3><a href="https://github.com/ersinkoc/phonebox" target="_blank" rel="noopener">PhoneBox ↗</a></h3>
+          <p>Contribuições para um projeto que transforma um celular antigo em painel de mesa para o PC.</p>
         </li>
         <li>
-          <a href="https://robsonbaioco.github.io/bichodex/" target="_blank" rel="noopener">Bichodex <span aria-hidden="true">↗</span></a>
+          <span class="tag">● no ar</span>
+          <h3><a href="https://robsonbaioco.github.io/bichodex/" target="_blank" rel="noopener">Bichodex ↗</a></h3>
           <p>Uma “pokédex” das espécies registradas perto de você, com dados do iNaturalist.</p>
         </li>
         <li>
-          <a href="https://robsonbaioco.github.io/tacta_counter/" target="_blank" rel="noopener">Contador Tacta <span aria-hidden="true">↗</span></a>
+          <span class="tag">● no ar</span>
+          <h3><a href="https://robsonbaioco.github.io/tacta_counter/" target="_blank" rel="noopener">Contador Tacta ↗</a></h3>
           <p>Conta os pontos de uma partida de Tacta a partir de uma foto da mesa.</p>
         </li>
         <li>
-          <a href="https://robsonbaioco.github.io/farmacia-tarefas/" target="_blank" rel="noopener">FarmaTarefas <span aria-hidden="true">↗</span></a>
+          <span class="tag">● no ar</span>
+          <h3><a href="https://robsonbaioco.github.io/farmacia-tarefas/" target="_blank" rel="noopener">FarmaTarefas ↗</a></h3>
           <p>Lista de tarefas instalável para quem trabalha em farmácia.</p>
         </li>
       </ul>
     </section>
 
-    <section aria-labelledby="t-form">
-      <h2 id="t-form">Formação</h2>
-      <ul class="linhas">
-        <li><span class="quem">MBA em Arquitetura de Software <em>Full Cycle</em></span><span class="quando">2026</span></li>
-        <li><span class="quem">Informática Biomédica <em>USP</em></span><span class="quando">2022</span></li>
-      </ul>
-    </section>
+    <div class="duas">
+      <section aria-labelledby="h-form">
+        <h2 id="h-form"><span class="ep"><b>GET</b>/formacao</span>Formação</h2>
+        <div class="form">
+          <p class="periodo">em andamento</p>
+          <h3>MBA em Arquitetura de Software</h3>
+          <p>Full Cycle</p>
+        </div>
+        <div class="form">
+          <p class="periodo">2022</p>
+          <h3>Bacharelado em Informática Biomédica</h3>
+          <p>Universidade de São Paulo (USP)</p>
+        </div>
+      </section>
+      <section aria-labelledby="h-stack">
+        <h2 id="h-stack"><span class="ep"><b>GET</b>/stack</span>Stack</h2>
+        <ul class="chips">
+          <li>PHP</li><li>Laravel</li><li>Vue</li><li>Inertia.js</li><li>React</li><li>SQL Server</li><li>MySQL</li><li>PostgreSQL</li><li>REST</li><li>SOAP</li><li>OAuth2</li><li>Docker</li><li>AWS</li><li>Pest</li>
+        </ul>
+      </section>
+    </div>
 
-    <footer class="rodape">
-      <span>© 2026 Robson Samir Baioco</span>
-      <button class="tema" type="button" aria-label="Alternar tema claro e escuro">Tema</button>
+    <footer>
+      <p class="mono"><span style="color:var(--ok)">$</span> exit <span class="cursor" aria-hidden="true"></span></p>
+      <p><a href="mailto:rsbaioco@gmail.com">rsbaioco@gmail.com</a> · Ribeirão Preto, SP</p>
     </footer>
-
   </main>
   <script src="assets/main.js" defer></script>
 </body>
