@@ -4,10 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Robson Baioco · Software Developer</title>
-  <meta name="description" content="Robson Samir Baioco, senior software developer in Ribeirão Preto, Brazil. PHP and Laravel back end and systems integration.">
+  <meta name="description" content="Robson Samir Baioco, senior software developer in Ribeirão Preto, Brazil. PHP and Laravel back end, systems integration and experience with healthcare data.">
   <link rel="canonical" href="https://robsonbaioco.github.io/en/">
   <link rel="alternate" hreflang="pt-BR" href="https://robsonbaioco.github.io/">
   <link rel="alternate" hreflang="en" href="https://robsonbaioco.github.io/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://robsonbaioco.github.io/zh/">
+  <link rel="alternate" hreflang="ja" href="https://robsonbaioco.github.io/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://robsonbaioco.github.io/">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Robson Baioco · Software Developer">
   <meta property="og:description" content="PHP and Laravel back end and systems integration.">
@@ -20,6 +23,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/style.css">
   <script>try { var t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="../assets/extras.css">
 </head>
 <body>
   <div class="barra">
@@ -28,6 +32,8 @@
       <nav class="ferramentas" aria-label="Language and theme">
         <a href="../" hreflang="pt-BR" lang="pt-BR">PT</a>
         <a href="./" hreflang="en" aria-current="page">EN</a>
+        <a href="../zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+        <a href="../ja/" hreflang="ja" lang="ja">日本語</a>
         <button class="tema" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">◐</button>
       </nav>
     </div>
@@ -45,7 +51,7 @@
   <span class="k">"based_in"</span><span class="p">:</span> <span class="s">"Ribeirão Preto, Brazil"</span><span class="p">,</span>
   <span class="k">"works"</span><span class="p">:</span> <span class="s">"on-site or remote, anywhere"</span>
 <span class="p">}</span></pre>
-        <p class="intro">For 10 years I have been making systems talk to each other. I like working end to end: understanding the problem with the people who have it, building, shipping to production and keeping it running.</p>
+        <p class="intro">I have been building software for 10 years, focused on PHP and Laravel back end and on critical integrations between systems: ERP, banks, logistics and HR. I work end to end, from gathering requirements with the business to architecture, implementation, testing, deployment and production support. Experience in healthtech and agribusiness, on systems where a failure hits revenue directly. I use AI every day, both to write code and to automate workflows with agents.</p>
         <nav class="contato" aria-label="Contact">
           <a class="botao principal" href="mailto:rsbaioco@gmail.com">rsbaioco@gmail.com</a>
           <a class="botao" href="https://www.linkedin.com/in/robsonbaioco/" target="_blank" rel="me noopener">LinkedIn</a>
@@ -54,17 +60,22 @@
       </div>
     </header>
 
-    <section aria-labelledby="h-dest">
-      <h2 id="h-dest"><span class="ep"><b>GET</b>/highlights</span>Highlights</h2>
-      <ul class="destaques">
-        <li class="c1"><strong>10 years</strong><span>building software, from healthtech to agribusiness</span></li>
-        <li class="c2"><strong>Open source</strong><span>merged contributions to PhoneBox, a project with over 14k stars</span></li>
-        <li class="c3"><strong>USP</strong><span>B.Sc. in Biomedical Informatics from the University of São Paulo</span></li>
+    <section aria-labelledby="h-num">
+      <h2 id="h-num"><span class="ep"><b>GET</b>/metrics</span>By the numbers</h2>
+      <ul class="numeros">
+        <li class="c1"><strong>10 years</strong><span>building software</span></li>
+        <li class="c2"><strong>99.98%</strong><span>success rate on an integration handling over 60k transmissions a year</span></li>
+        <li class="c3"><strong>2 min → &lt;1 s</strong><span>response time of a critical screen, from database tuning alone</span></li>
+        <li class="c4"><strong>478</strong><span>users on a healthcare system I built from scratch, on my own</span></li>
       </ul>
     </section>
 
     <section aria-labelledby="h-exp">
       <h2 id="h-exp"><span class="ep"><b>GET</b>/experience</span>Experience</h2>
+      <div class="saude">
+        <h3>Healthcare: sensitive data, systems that cannot fail</h3>
+        <p>Over six years in healthcare. I started at a blood center, before Brazil's data protection law (LGPD) took effect, where data integrity was already a priority. Later, at healthtech companies, I worked with patient and beneficiary data under the LGPD, which classifies health data as sensitive and protects it with much stricter rules than ordinary personal data. That taught me to handle every change with care: least-privilege access, traceability, testing before deployment and close monitoring in production, because there the system cannot go down and the data has to be right.</p>
+      </div>
       <ol class="tempo">
         <li class="c1">
           <p class="periodo">2024 — present</p>
@@ -76,13 +87,13 @@
           <p class="periodo">2023 — 2024</p>
           <h3>Funcional Health Tech</h3>
           <p class="cargo">Software Developer</p>
-          <p class="desc">Evolving a prescription drug benefits platform used by large pharmacy chains.</p>
+          <p class="desc">A prescription drug benefits platform used by large pharmacy chains, holding data on hundreds of thousands of beneficiaries.</p>
         </li>
         <li class="c3">
           <p class="periodo">2021 — 2023</p>
           <h3>Carefy</h3>
           <p class="cargo">Software Developer</p>
-          <p class="desc">SaaS for health insurers: new screens and data integration for each new client.</p>
+          <p class="desc">SaaS for health insurers, with clinical data on hospital stays: new screens and data integration for each new client.</p>
         </li>
         <li class="c4">
           <p class="periodo">2019 — 2021</p>
@@ -97,32 +108,83 @@
           <p class="desc">Designed and built, on my own, the quality management document system.</p>
         </li>
       </ol>
+      <p class="mais"><a href="https://www.linkedin.com/in/robsonbaioco/" target="_blank" rel="noopener">→ full history on LinkedIn</a></p>
+    </section>
+
+    <section aria-labelledby="h-int">
+      <h2 id="h-int"><span class="ep"><b>GET</b>/integrations</span>Integrations</h2>
+      <p class="intro" style="margin-bottom:16px">I make different systems talk to each other, with the company's management system at the center and each area exchanging data with it automatically and reliably.</p>
+      <div class="mapa" role="img" aria-label="Diagram: the company's management system (ERP) at the center, connected to payments, sales, logistics and HR">
+        <div class="no centro"><span>ERP</span>Business management</div>
+        <div class="no g1"><span>Payments</span>Banks and billing<small>bank slips, Pix, automatic reconciliation</small></div>
+        <div class="no g2"><span>Sales</span>CRM<small>orders and invoicing</small></div>
+        <div class="no g3"><span>Logistics</span>Transport and freight<small>trips, freight payments, delivery proofs</small></div>
+        <div class="no g4"><span>HR</span>People<small>employees and occupational health</small></div>
+      </div>
+      <p class="nota">Under the hood: <code>REST</code> <code>SOAP/WSDL</code> <code>OAuth2</code> <code>mTLS</code> <code>webhooks</code> <code>queues and workers</code> <code>idempotency</code></p>
+    </section>
+
+    <section aria-labelledby="h-os">
+      <h2 id="h-os"><span class="ep"><b>GET</b>/open-source</span>Open source</h2>
+      <div class="os">
+        <h3><a href="https://github.com/ersinkoc/phonebox" target="_blank" rel="noopener">PhoneBox ↗</a></h3>
+        <p>A project with over 14k stars that turns an old Android phone into a desk panel and control deck for your computer. I contribute new features and a browser extension that works with it.</p>
+        <ul class="chips"><li>C#</li><li>.NET</li><li>JavaScript</li><li>Kotlin</li><li>Browser extension</li></ul>
+      </div>
+      <div class="os">
+        <h3><a href="https://github.com/robsonbaioco/SwitchU" target="_blank" rel="noopener">SwitchU ↗</a></h3>
+        <p>A fork of a Wii U–style home menu for the Nintendo Switch, with my own builds and tweaks.</p>
+        <ul class="chips"><li>C++</li><li>xmake</li><li>Homebrew</li></ul>
+      </div>
     </section>
 
     <section aria-labelledby="h-proj">
-      <h2 id="h-proj"><span class="ep"><b>GET</b>/projects</span>Projects</h2>
-      <ul class="projetos">
-        <li>
-          <span class="tag">open source</span>
-          <h3><a href="https://github.com/ersinkoc/phonebox" target="_blank" rel="noopener">PhoneBox ↗</a></h3>
-          <p>Contributions to a project that turns an old phone into a desk panel for your computer.</p>
-        </li>
+      <h2 id="h-proj"><span class="ep"><b>GET</b>/projects</span>Personal projects</h2>
+      <ul class="projetos seis">
         <li>
           <span class="tag">● live</span>
           <h3><a href="https://robsonbaioco.github.io/bichodex/" target="_blank" rel="noopener">Bichodex ↗</a></h3>
-          <p>A “pokédex” of the species recorded around you, with iNaturalist data (in Portuguese).</p>
+          <p>A “pokédex” of the species recorded around you, with iNaturalist data and three daily biodiversity games (in Portuguese).</p>
+          <p class="links"><a href="https://github.com/robsonbaioco/bichodex" target="_blank" rel="noopener">code</a></p>
+          <ul class="chips"><li>React</li><li>Vite</li><li>PWA</li><li>iNaturalist API</li></ul>
         </li>
         <li>
           <span class="tag">● live</span>
           <h3><a href="https://robsonbaioco.github.io/tacta_counter/" target="_blank" rel="noopener">Tacta Counter ↗</a></h3>
-          <p>Scores a game of Tacta from a photo of the table.</p>
+          <p>Scores a game of Tacta from a photo of the table, entirely in the browser.</p>
+          <p class="links"><a href="https://github.com/robsonbaioco/tacta_counter" target="_blank" rel="noopener">code</a></p>
+          <ul class="chips"><li>TypeScript</li><li>Computer vision</li><li>Vite</li></ul>
         </li>
         <li>
           <span class="tag">● live</span>
           <h3><a href="https://robsonbaioco.github.io/conchamagica/" target="_blank" rel="noopener">Magic Shell ↗</a></h3>
-          <p>Ask a question and the shell answers out loud, in English or Portuguese.</p>
+          <p>Ask a question and the shell answers out loud, in English or Portuguese, with speech-synthesized audio.</p>
+          <p class="links"><a href="https://github.com/robsonbaioco/conchamagica" target="_blank" rel="noopener">code</a></p>
+          <ul class="chips"><li>JavaScript</li><li>Text-to-speech</li></ul>
+        </li>
+        <li>
+          <span class="tag">back end</span>
+          <h3><a href="https://github.com/robsonbaioco/account-simulator" target="_blank" rel="noopener">Account Simulator ↗</a></h3>
+          <p>A Laravel REST API that simulates bank accounts: balance, withdrawals and deposits, with MySQL and Docker Compose.</p>
+          <p class="links"><a href="https://github.com/robsonbaioco/account-simulator" target="_blank" rel="noopener">code</a></p>
+          <ul class="chips"><li>Laravel</li><li>MySQL</li><li>Docker</li><li>REST</li></ul>
+        </li>
+        <li>
+          <span class="tag">● live</span>
+          <h3><a href="https://robsonbaioco.github.io/FortuneTellingMachine/" target="_blank" rel="noopener">Fortune Telling Machine ↗</a></h3>
+          <p>A browser fortune-telling machine, an early game experiment in HTML and JavaScript.</p>
+          <p class="links"><a href="https://github.com/robsonbaioco/FortuneTellingMachine" target="_blank" rel="noopener">code</a></p>
+          <ul class="chips"><li>HTML</li><li>JavaScript</li></ul>
+        </li>
+        <li>
+          <span class="tag">● live</span>
+          <h3><a href="https://robsonbaioco.github.io/marioWeb/" target="_blank" rel="noopener">Mario Web ↗</a></h3>
+          <p>A simple platformer made for fun, with no dependencies and no build step.</p>
+          <p class="links"><a href="https://github.com/robsonbaioco/marioWeb" target="_blank" rel="noopener">code</a></p>
+          <ul class="chips"><li>JavaScript</li><li>jQuery</li></ul>
         </li>
       </ul>
+      <p class="mais"><a href="https://github.com/robsonbaioco?tab=repositories" target="_blank" rel="noopener">→ all public repositories</a></p>
     </section>
 
     <div class="duas">
@@ -138,12 +200,25 @@
           <h3>B.Sc. in Biomedical Informatics</h3>
           <p>University of São Paulo (USP)</p>
         </div>
+        <h3 class="sub">Extracurricular activities</h3>
+        <ul class="extra">
+          <li>President, Quality Director and Internal Projects Coordinator at InjoBio Jr., the Biomedical Informatics student consulting company at USP</li>
+          <li>Design and Creative Director of the student union</li>
+          <li>Webmaster of the Brazilian Biomedical Informatics Portal</li>
+          <li>Computer skills teacher at Instituto Tio João</li>
+        </ul>
       </section>
       <section aria-labelledby="h-stack">
         <h2 id="h-stack"><span class="ep"><b>GET</b>/stack</span>Stack</h2>
-        <ul class="chips">
-          <li>PHP</li><li>Laravel</li><li>Vue</li><li>Inertia.js</li><li>React</li><li>SQL Server</li><li>MySQL</li><li>PostgreSQL</li><li>REST</li><li>SOAP</li><li>OAuth2</li><li>Docker</li><li>AWS</li><li>Pest</li>
-        </ul>
+        <dl class="stack">
+          <div><dt>Back end</dt><dd>PHP 8, Laravel, Yii, CodeIgniter, REST, SOAP, queues and workers, Laravel Passport, Pest, PHPUnit</dd></div>
+          <div><dt>Front end</dt><dd>Vue 2 and 3, Inertia.js, Vuetify, AG Grid, React, Vite</dd></div>
+          <div><dt>Data</dt><dd>SQL Server, MySQL, PostgreSQL, MongoDB, Redis, data modeling and query optimization</dd></div>
+          <div><dt>Infrastructure</dt><dd>AWS (S3, Vapor), Docker, Supervisor, Cleavr, Git, GitHub</dd></div>
+          <div><dt>AI-assisted development</dt><dd>Claude Code, GitHub Copilot, DeepSeek Harness with NVIDIA models</dd></div>
+          <div><dt>AI automation</dt><dd>agents, skills and plugins that automate workflows, such as ticket handling and code review</dd></div>
+          <div><dt>Languages</dt><dd>Portuguese (native); fluent technical English in reading and writing</dd></div>
+        </dl>
       </section>
     </div>
 

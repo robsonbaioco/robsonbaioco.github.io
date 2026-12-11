@@ -161,9 +161,9 @@ h2 .ep b { color: var(--ok); font-weight: 600; margin-right: 6px; }
 
 /* Linha do tempo */
 .tempo { list-style: none; margin: 0; padding: 0 0 0 22px; border-left: 2px solid var(--borda); }
-.tempo li { position: relative; padding: 0 0 26px; }
-.tempo li:last-child { padding-bottom: 0; }
-.tempo li::before {
+.tempo > li { position: relative; padding: 0 0 26px; }
+.tempo > li:last-child { padding-bottom: 0; }
+.tempo > li::before {
   content: ""; position: absolute; left: -29px; top: 6px; width: 12px; height: 12px; border-radius: 50%;
   background: var(--cor, var(--acento)); box-shadow: 0 0 0 4px var(--fundo);
 }
