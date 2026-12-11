@@ -6,11 +6,13 @@ HTML, CSS e JavaScript puros, sem build. Para ver localmente, abra o `index.html
 
 - `index.html`: português
 - `en/index.html`, `zh/index.html`, `ja/index.html`: inglês, chinês simplificado e japonês (manter as quatro em sincronia)
+- `cartao/` (e `en/cartao/`, `zh/cartao/`, `ja/cartao/`): versão cartão de visita, uma tela só, para mandar em mensagem
 - `assets/style.css`: estilos base; tema escuro por padrão, claro pelo sistema ou pelo botão ◐
-- `assets/extras.css`: números, card de saúde, mapa de integrações, open source, stack e fontes CJK
-- `assets/main.js`: só a troca de tema
+- `assets/extras.css`: diagrama de integrações, números, trajetória em formato de status page, vitrine de projetos, stack, cartão e fontes CJK
+- `assets/main.js`: troca de tema, barra do topo que acompanha a seção visível e números que contam até o valor (respeitando `prefers-reduced-motion`)
+- `assets/img/`: capturas dos projetos
 - `.nojekyll`: o GitHub Pages serve os arquivos como estão
 
-Visual com tema de API (barra `GET /robson 200 OK`, seções como endpoints, apresentação em JSON).
+Visual com tema de API (barra `GET /robson 200 OK`, seções como endpoints) e pouco texto: o detalhe de cada empresa fica no LinkedIn. Ícones desenhados à mão em SVG; logos da stack do [Simple Icons](https://simpleicons.org) (CC0), embutidos na página.
 
-Regra de conteúdo: números e integrações sempre genéricos, legíveis para quem é de fora, sem nomes de parceiros, sistemas, volumes ou time dos empregadores. Experiência em uma linha por empresa; o histórico completo fica no LinkedIn.
+Regra de conteúdo: números e integrações sempre genéricos, legíveis para quem é de fora, sem nomes de parceiros, sistemas, volumes ou time dos empregadores.
